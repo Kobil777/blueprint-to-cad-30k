@@ -1,9 +1,8 @@
 # Blueprint-to-CAD 30K
 
 [![Hugging Face Demo](https://img.shields.io/badge/Hugging_Face-Free_Demo_(100_Parts)-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/datasets/kob1991/blueprint-to-cad-30k-demo)
-[![Buy Indie & Research Tier (9K Parts) — $249](https://img.shields.io/badge/Buy_Indie_Tier_(9K_Parts)-$249-0062FF?style=for-the-badge)](https://buy.polar.sh/polar_cl_h8W1EJapnkWgzf6fwbdjQJgctmVF77e9S2oQG08WPhX)
-[![Buy Commercial Full Tier (30K Parts) — $890](https://img.shields.io/badge/Buy_Commercial_Tier_(30K_Parts)-$890-059669?style=for-the-badge)](https://buy.polar.sh/polar_cl_zA2s5Nk13tBoSR1d7ARgqBzQ6tBJkL2hTz3mq1YUmci)
 [![Code License: MIT](https://img.shields.io/badge/Code_License-MIT-4B5563?style=for-the-badge)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25537384.svg)](https://doi.org/10.5281/zenodo.25537384)
 
 ![Multi-View PBR Renders](preview_renders_16.png)
 
@@ -18,6 +17,10 @@
 All **30,000 parts** are 100% procedurally generated across **18 mechanical & electronic CAD generators** (`g01`–`g18`) and **6 balanced PBR materials**, with zero scraped third-party geometry.
 
 This GitHub repository hosts the official Python streaming loader (`quick_loader.py`), schema verification CLI, and dataset documentation.
+
+> **Instant Full-Scale Access (Polar.sh or Gumroad):**
+> - **Indie & Research Tier (9,000 parts / 19.12 GB — $249):** [**Buy on Polar.sh**](https://buy.polar.sh/polar_cl_h8W1EJapnkWgzf6fwbdjQJgctmVF77e9S2oQG08WPhX) · [**Buy on Gumroad**](https://kobilzakirov.gumroad.com/l/blueprint-to-cad-9k-indie)
+> - **Commercial Full Tier (30,000 parts / 63.53 GB — $890):** [**Buy on Polar.sh**](https://buy.polar.sh/polar_cl_zA2s5Nk13tBoSR1d7ARgqBzQ6tBJkL2hTz3mq1YUmci) · [**Buy on Gumroad**](https://kobilzakirov.gumroad.com/l/blueprint-to-cad-30k-commercial)
 
 ---
 
@@ -36,9 +39,9 @@ This GitHub repository hosts the official Python streaming loader (`quick_loader
 | **Canonical Split (`train / val / test`)** | `100 / 0 / 0` | `8,104 / 448 / 448` | `27,012 / 1,494 / 1,494` |
 | **Watertight Manifold** | 98.00% | 97.48% | 97.48% |
 | **Total Size** | 220 MB | 19.12 GB | 63.53 GB |
-| **Access** | [Download on HF](https://huggingface.co/datasets/kob1991/blueprint-to-cad-30k-demo) | [**Buy Now — $249**](https://buy.polar.sh/polar_cl_h8W1EJapnkWgzf6fwbdjQJgctmVF77e9S2oQG08WPhX) | [**Buy Now — $890**](https://buy.polar.sh/polar_cl_zA2s5Nk13tBoSR1d7ARgqBzQ6tBJkL2hTz3mq1YUmci) |
+| **Access** | [HF](https://huggingface.co/datasets/kob1991/blueprint-to-cad-30k-demo) · [Zenodo](https://doi.org/10.5281/zenodo.25537384) | **$249** — [Polar.sh](https://buy.polar.sh/polar_cl_h8W1EJapnkWgzf6fwbdjQJgctmVF77e9S2oQG08WPhX) · [Gumroad](https://kobilzakirov.gumroad.com/l/blueprint-to-cad-9k-indie) | **$890** — [Polar.sh](https://buy.polar.sh/polar_cl_zA2s5Nk13tBoSR1d7ARgqBzQ6tBJkL2hTz3mq1YUmci) · [Gumroad](https://kobilzakirov.gumroad.com/l/blueprint-to-cad-30k-commercial) |
 
-*Instant automated delivery: immediately after checkout on Polar.sh, you receive download instructions (with a dedicated read-only Hugging Face access token and resumable download commands) and your corresponding `LICENSE.txt` file. Need a formal enterprise invoice or custom agreement? [Contact Sales](mailto:kobil_zak@list.ru?subject=Blueprint-to-CAD%2030K%20Enterprise%20License).*
+*Instant automated delivery: immediately after checkout on either Polar.sh or Gumroad, you receive `DOWNLOAD_INSTRUCTIONS.txt` (with a dedicated read-only Hugging Face access token and resumable download commands) and your corresponding `LICENSE.txt` file. Need a formal enterprise invoice or custom agreement? [Contact Sales](mailto:kobil_zak@list.ru?subject=Blueprint-to-CAD%2030K%20Enterprise%20License).*
 
 ---
 
@@ -110,7 +113,7 @@ for item in iter_paired_samples(Path("./blueprint_cad_demo_100"), split="train")
 ## Licensing
 
 - **Code in this repository (`quick_loader.py`, utilities):** Licensed under the [MIT License](LICENSE).
-- **Dataset (`Demo 100`, `Indie 9K`, `Commercial 30K`):** Subject to separate dataset licenses. The Free Demo on Hugging Face is strictly for non-commercial evaluation and academic inspection. Commercial training or production use requires an [Indie 9K ($249)](https://buy.polar.sh/polar_cl_h8W1EJapnkWgzf6fwbdjQJgctmVF77e9S2oQG08WPhX) or [Commercial 30K ($890)](https://buy.polar.sh/polar_cl_zA2s5Nk13tBoSR1d7ARgqBzQ6tBJkL2hTz3mq1YUmci) license.
+- **Dataset (`Demo 100`, `Indie 9K`, `Commercial 30K`):** Subject to separate dataset licenses. The Free Demo on Hugging Face and Zenodo is strictly for non-commercial evaluation and academic inspection. Commercial training or production use requires an **Indie 9K ($249)** ([Polar.sh](https://buy.polar.sh/polar_cl_h8W1EJapnkWgzf6fwbdjQJgctmVF77e9S2oQG08WPhX) · [Gumroad](https://kobilzakirov.gumroad.com/l/blueprint-to-cad-9k-indie)) or **Commercial 30K ($890)** ([Polar.sh](https://buy.polar.sh/polar_cl_zA2s5Nk13tBoSR1d7ARgqBzQ6tBJkL2hTz3mq1YUmci) · [Gumroad](https://kobilzakirov.gumroad.com/l/blueprint-to-cad-30k-commercial)) license.
 
 For enterprise licensing, custom generators, or invoicing, contact **kobil_zak@list.ru**.
 
@@ -122,6 +125,8 @@ For enterprise licensing, custom generators, or invoicing, contact **kobil_zak@l
   author    = {Qobil Zokirov},
   year      = {2026},
   version   = {2.0.0},
-  url       = {[https://huggingface.co/datasets/kob1991/blueprint-to-cad-30k-demo](https://huggingface.co/datasets/kob1991/blueprint-to-cad-30k-demo)}
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25537384},
+  url       = {[https://doi.org/10.5281/zenodo.25537384](https://doi.org/10.5281/zenodo.25537384)}
 }
 ```
